@@ -1,0 +1,14 @@
+name: abhinav naithani
+
+on: 
+  push:
+    branches: [main]
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+
+
+    steps:
+      - name: greetingd
+        run: echo "hello all"
